@@ -7,26 +7,6 @@ Currently it can be built to reuse the stock belts, stock pulleys and mounting g
 Of course, you can upgrade all these parts to better quality components, as the mod can be reconfigured easily. Please note the dimensions on the stock pulleys and spacers may vary from 3rd party options and require some further modification.
 
 
-# Table of Contents
-- **Before You Start**
-    - [**Important Checks**](#-important-checks)
-    - [Required Equipment](#required-equipment)
-- **Printing Parts**
-    - [Print Settings](#print_settings)
-    - [Materials](#materials)
-- **Assembly**
-    - [Printhead](#printhead)
-    - [Idlers](#idlers)
-    - [Gantry Mounts](#gantry_mounts)
-    - [Motor Mounts](#motor_mounts)
-    - [Rails](#Rails)
-    - [Other Components](#other_components)
-    - [Final Assembly](#final_assembly)
-- **Tuning**
-    - [Klipper](#klipper)
-    - [Tuning](#tuning)
-
-
 # Before You Start
 
 ## Important Checks
