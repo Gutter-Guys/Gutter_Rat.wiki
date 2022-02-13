@@ -1,5 +1,3 @@
-# Help Wanted
-
 Currently, our project is still volatile, constantly changing every day. That being said, If you are willing to contribute to this project, please follow these steps to minimize friction. 
 
 1. Open the issue regarding what you wish to add or change. This is done to see if we already have something in the works.
