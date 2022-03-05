@@ -8,3 +8,25 @@ Currently, our project is still volatile, constantly changing every day. That be
 4. staging is where your change will stay the longest as we get everything together.
 
 Thank-you in advance for your cooperation in this manner. 
+
+# Workflow
+The following is an outline of how our project's workflow is.
+
+# Order
+new branch -> testing -> development -> staging -> main 
+first we create a new branch with the change we wish to make. we name the branch distinctly, this is to clearly mark what we are adding, removing, adjusting.
+ 
+## testing
+This branch is where the new branch will be merged. Here everything is up in the air and uncertain. 
+
+## development
+here we are certain we are going to use it but needs more refinement
+
+## staging
+In this stage the following things need to be done. 
+  1. Edit the release.md file describing all changes 
+  2. A pre-release needs to be made so that supporters can try the new adjustments.
+  3. Developers need to sign off on the changes before it gets merged to main for a main release.
+## tag naming scheme
+ In pre-release stage it should increment by 0.0.1-beta. This is to notify that it is not ready for average users. 
+ On main releases we increment by 0.1.0.
